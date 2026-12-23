@@ -2,5 +2,3 @@ Practicing the usage of git by adding a dummy file
 named as notes.txt and check how it commit to changes
 #######
 this is in continuation of the same file to check how it commits to changes to same file.   
-#####
-editing this file in try-idea branch to see if the change occurs only in this branch or even the main
