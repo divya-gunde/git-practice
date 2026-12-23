@@ -1,0 +1,2 @@
+Practicing the usage of git by adding a dummy file 
+named as notes.txt and check how it commit to changes
