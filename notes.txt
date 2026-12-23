@@ -1,2 +1,4 @@
 Practicing the usage of git by adding a dummy file 
 named as notes.txt and check how it commit to changes
+#######
+this is in continuation of the same file to check how it commits to changes to same file.   
